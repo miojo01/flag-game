@@ -1,8 +1,10 @@
-import React from 'react'
+import './Flag.css'
 
-function Flag() {
+function Flag({flagUrl}) {
   return (
-    <div>flag</div>
+    <div>
+      {flagUrl && <img src={flagUrl} alt="Bandeira" className='flag' />}
+    </div>
   )
 }
 
